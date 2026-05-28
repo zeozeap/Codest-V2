@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "X-Plorer",
+    "description": "A file management system with authentication and uploads.",
+    "thumbnail": "https://iamuttam.vercel.app/x-plorer.png",
+    "tech": ["Next.js", "React", "MongoDB", "Node.js"],
+    "github": "https://github.com/This-is-Uttam/",
+    "url": "https://xplorer-murex.vercel.app/"
+  },
+  {
+    "id": 2,
+    "name": "ChatApp",
+    "description": "Real-time monitoring and management dashboard for cloud resources.",
+    "thumbnail": "https://iamuttam.vercel.app/chat-app.png",
+    "tech": ["Next.js", "Node.js", "React", "MongoDB"],
+    "github": "https://github.com/This-is-Uttam/Chat-App",
+    "url": "https://chat-app-tau-mauve-15.vercel.app/"
+  },
+  {
+    "id": 3,
+    "name": "E-Commerce Microservices",
+    "description": "Modern e-commerce platform built with microservices architecture.",
+    "thumbnail": "https://iamuttam.vercel.app/my-shopkeeper.png",
+    "tech": ["Next.js", "Node.js", "React", "MongoDB"],
+    "github": "https://github.com/This-is-Uttam/my-shopkeeper",
+    "url": "https://my-shopkeeper.vercel.app/"
+    },
+    {
+    "id": 1,
+    "name": "Lia Invoicing System",
+    "description": "A Invoicing system with authentication and uploads.",
+    "thumbnail": "https://i.ibb.co/8n4wvMn0/Screenshot-2026-05-26-120615.png",
+    "tech": ["Express.js", "React", "MongoDB", "Node.js", "Google OAuth"],
+    "github": "https://github.com/This-is-Uttam/",
+    "url": "https://xplorer-murex.vercel.app/"
+  },
+  {
+    "id": 2,
+    "name": "SecondBite Restaurant Dashboard",
+    "description": "Real-time monitoring and management of menu etc.",
+    "thumbnail": "https://i.ibb.co/WvrbMfH9/Screenshot-2026-05-26-141512.png",
+    "tech": ["Next.js", "Node.js", "React", "MongoDB"],
+    "github": "https://github.com/zeozeap/SecondBite",
+    "url": "https://second-bite-kohl.vercel.app/"
+  },
+  {
+    "id": 3,
+    "name": "Ramphor Hosting Panel",
+    "description": "Modern Hosting Panel with best features",
+    "thumbnail": "https://i.ibb.co/5xMyJ6SW/Chat-GPT-Image-May-28-2026-08-51-42-AM.png",
+    "tech": ["Next.js", "Node.js", "React", "MongoDB"],
+    "github": "https://github.com/zeozeap/Rhamphor-hosting-panel",
+    "url": "codest.in"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Aman Sharma",
+    "role": "Full Stack Web/Web3 Developer",
+    "bio": "Passionate full stack developer with expertise in React, Node.js, and blockchain technologies.",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "languages": ["React", "Node.js", "Solidity", "TypeScript", "GitHub", "AWS", "MongoDB", "Docker", "Kubernetes", "Next.js", "Tailwind CSS", "Python"],
+    "github": "https://github.com/zeozeap",
+    "twitter": "https://twitter.com/",
+    "linkedin": "https://www.linkedin.com/in/aman-sharma-19b487411/",
+    "email": "contact@codest.in"
+  },
+  {
+    "id": 2,
+    "name": "Uttam Sharma",
+    "role": "Full Stack Web/App Developer",
+    "bio": "Experienced Web/App developer specializing in Next.js, cloud infrastructure, and database optimization.",
+    "avatar": "https://i.pravatar.cc/150?img=68",
+    "languages": ["Kotlin", "Java", "Next.js", "React.js", "Tailwind CSS", "GitHub", "AWS", "MongoDB", "Docker", "Kubernetes", "Python", "TypeScript", "Solidity"],
+    "github": "https://github.com/This-is-Uttam",
+    "twitter": "https://twitter.com/",
+    "linkedin": "https://www.linkedin.com/in/uttam-sharma-745306258/",
+    "email": "contact@codest.in"
+  }
+]
